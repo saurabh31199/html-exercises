@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            width: 100vw;
+            height: 100vh;
+        }
+        .header{
+            width: 100%;
+            height: 10%;
+            background-color: blue;
+        }
+        .main{
+            border: 2px solid red;
+            height: 80%;
+            width: 100%;
+            display: flex;
+        }
+        .leftnav{
+            width: 20%;
+            height: 100%;
+            background-color: aquamarine;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 20px;
+            font-weight: 900;
+            line-height: 30px;
+            
+        }
+        .leftnav a:hover{
+            background-color: brown;
+        }
+        
+        .leftnav a{
+            margin: 5px;
+
+        }
+        .mainwork{
+            width: 80%;
+            height: 100%;
+            background-color: yellow;
+        }
+        .footer{
+            width: 100%;
+            height: 10%;
+            background-color: blueviolet;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">HEADER</div>
+        <div class="main">
+            <div class="leftnav">
+                <a href="lists.html" target="myFrame">Lists</a><br>
+                <a href="links_image.html" target="myFrame">Link</a><br>
+                <a href="menu_3bar_x.html" target="myFrame">3bar</a><br>
+                <a href="pexels-tamarita-7336630.jpg" target="myFrame">photo</a>
+            </div>
+            <div class="mainwork">
+                <iframe src="index.html" frameborder="0" title="study purpose" name="myFrame" width="100%" height="100%"></iframe>
+            </div>
+        </div>
+        <div class="footer">FOOTER</div>
+    </div>
+</body>
+</html>

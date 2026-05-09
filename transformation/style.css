@@ -1,0 +1,25 @@
+        .main{
+            display: inline-block;
+            border: 2px solid red;
+        }
+
+        .box1, .box2, .box3{
+            height: 5px;
+            width: 35px;
+            background-color: black;
+            margin: 6px;
+            transition: 0.4s;
+        }
+
+        .change .box1{
+            transform: translate(0,11px) rotate(-45deg);
+        }
+
+        .change .box2{
+            opacity: 0;      
+        }
+
+        .change .box3{
+            transform: translate(0,-11px) rotate(45deg);
+        }
+    
