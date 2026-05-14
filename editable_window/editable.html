@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            width: 1000px;
+            height: 1000px;
+                       border: 2px solid yellow;
+        }
+        #html-code, #output {
+            width: 400px;
+            height: 500px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+    <!-- The Code Input Box -->
+        <textarea id="html-code" placeholder="Enter HTML here..." onkeyup="run()"></textarea>
+    
+    <!-- The Live Preview Window -->
+        <iframe id="output"></iframe>
+    </div>
+    <script>
+        function run() {
+    let htmlCode = document.getElementById("html-code").value;
+    let output = document.getElementById("output");
+    
+    // Access the iframe's internal content and update it
+    output.contentDocument.body.innerHTML = htmlCode;
+}
+    </script>
+
+</body>
+</html>

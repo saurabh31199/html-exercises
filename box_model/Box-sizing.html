@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box-sizing</title>
+    <style>
+        .box-one{
+            box-sizing: border-box;
+            background-color: #EB5757;
+            display: grid;             
+            place-items: center;
+            
+            height: 100px;
+            width: 100px;
+            padding: 10px;
+            border: 15px solid red;
+            margin: auto;     /*Setting horizontal centering element by margin="auto"*/
+            
+        }
+        .box-two{
+            box-sizing: content-box;
+            background-color: #27AE60;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            height: 100px;
+            width: 100px;
+            padding: 10px;
+            border: 15px solid green;
+            margin: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="box-one">BOX-1</div>
+    <div class="box-two">BOX-2</div>
+</body>
+</html>

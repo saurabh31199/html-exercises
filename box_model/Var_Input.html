@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root{
+            --bgcolor:#00ffaa;
+            --boxcolor:rgba(223, 67, 69, 0.5);
+        }
+        p, #newbox {
+            background-color: var(--bgcolor);  /*Giving variable as input*/
+        }
+        .container{
+            margin: auto;
+            background-color: var(--boxcolor);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p>I am a paragraph.</p>
+        <div>
+            <p>P1</p>
+            <p>P2</p>
+            <p>P3</p>
+            <p>P4</p>
+            <p>P5</p>
+        </div>
+        <div id="newbox">New Div</div>
+    </div>
+</body>
+</html>
